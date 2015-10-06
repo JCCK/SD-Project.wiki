@@ -2,7 +2,12 @@
 
 **As a** ##### **I want to / I don’t want to** ######## **so that I / so I can** ##########
 
-Following the above format will ensure that there will be a valid user story.
+
+## Central Station
+
+The central station should display all of the patients stats at all times.
+
+If an alarm goes off, this should clearly display what bed it is and give an audible sound too
 
 ## Medical Staff
 As an on call medical staff, I want to receive alerts via pagers or SMS messages so that I can respond to patients as fast as possible.
