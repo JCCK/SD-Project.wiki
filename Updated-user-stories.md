@@ -1,4 +1,4 @@
-		# **Updated User Stories**
+		# Updated User Stories
 
 ## Station
 
