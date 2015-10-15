@@ -1,6 +1,6 @@
 # Updated User Stories
 
-## Station
+## Central Station
 
 •	As a staff member I want the central station to display all of the patients module values, at all times.
 
