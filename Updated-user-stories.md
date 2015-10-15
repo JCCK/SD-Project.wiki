@@ -16,6 +16,7 @@
 
 •	As a staff member I want a visual and audible alarm to be activated on a patient’s bed so that the patient in need of assistance can be easily recognized. 
 
+*      If any of the patients stats fall to zero, the system should sound a different sounding alarm that could not be muted until the staff member is at the patients bedside.
 
 ## Medical Staff
 
